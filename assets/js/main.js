@@ -1,5 +1,5 @@
 // >>> LINK DE CHECKOUT DO HOTMART (oferta Ceia de Natal Descomplicada, R$ 19,90) <<<
-var CHECKOUT_URL = '';
+var CHECKOUT_URL = 'https://pay.hotmart.com/Q108676392P?off=6sqwq7ph';
 
 var y = document.getElementById('year');
 if (y) y.textContent = new Date().getFullYear();
