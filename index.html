@@ -12,8 +12,9 @@
   <meta name="theme-color" content="#17402F">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Great+Vibes&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/natal.css">
 
   <!-- Meta Pixel -->
   <script>
@@ -29,12 +30,14 @@
 </head>
 <body>
 
-  <div class="topbar">🎄 25 receitas de Natal • <strong>Bônus grátis</strong></div>
+  <div class="topbar">🎄 Faltam <b id="dias">--</b> dias para o Natal • <strong>Organize sua ceia hoje</strong></div>
 
   <header class="hero">
+    <canvas id="snow"></canvas>
+    <div class="lights" id="lights"></div>
     <div class="container hero-grid">
       <div class="hero-text">
-        <span class="eyebrow">E-book de receitas</span>
+        <span class="eyebrow">🎄 25 receitas + bônus grátis</span>
         <h1>Ceia de Natal <em>Descomplicada</em></h1>
         <p class="lead">25 receitas para uma mesa farta, com cronograma dos dias, lista de compras e cardápio pronto para 5, 10 ou 15 pessoas. Sem estresse na cozinha.</p>
         <ul class="checks">
@@ -48,10 +51,49 @@
         <p class="secure">🔒 Compra segura pela Hotmart</p>
       </div>
       <div class="hero-img">
+        <div class="hero-badge"><b>25</b><span>RECEITAS</span></div>
         <img src="assets/img/hero.webp" alt="E-book Ceia de Natal Descomplicada com 25 receitas e o bônus Sobremesas de Natal" width="1100" height="1170" fetchpriority="high">
       </div>
     </div>
   </header>
+
+  <div class="marquee"><div><span>❄ 25 RECEITAS DE NATAL</span><span>🎄 CRONOGRAMA DA CEIA</span><span>⭐ LISTA DE COMPRAS</span><span>🎁 BÔNUS: 10 SOBREMESAS</span><span>❄ 25 RECEITAS DE NATAL</span><span>🎄 CRONOGRAMA DA CEIA</span><span>⭐ LISTA DE COMPRAS</span><span>🎁 BÔNUS: 10 SOBREMESAS</span></div></div>
+
+  <section class="pain">
+    <div class="container narrow">
+      <span class="eyebrow">Você se identifica?</span>
+      <h2>Dia 24 chegando e você ainda <em>sem saber por onde começar?</em></h2>
+      <div class="pain-list">
+        <div>Não sabe o que fazer em cada dia</div>
+        <div>Esquece ingrediente e corre ao mercado de última hora</div>
+        <div>Passa a noite na cozinha e não aproveita a família</div>
+        <div>Não sabe quanto fazer para a quantidade de convidados</div>
+      </div>
+      <p class="pain-sol"><span class="script">Com um plano pronto, tudo muda.</span>O e-book organiza a ceia inteira: o que comprar, o que adiantar e o que fazer em cada hora.</p>
+    </div>
+  </section>
+
+  <section class="menu">
+    <div class="container center">
+      <span class="eyebrow">O cardápio</span>
+      <h2>Receitas que enchem a mesa de Natal</h2>
+      <p class="sub">Do peru à rabanada: pratos clássicos, com ingredientes que você encontra em qualquer mercado.</p>
+      <div class="mosaic">
+        <figure class="big"><img src="assets/img/foto-peru.webp" alt="Peru de Natal assado" loading="lazy"><figcaption>Peru Assado Suculento</figcaption></figure>
+        <figure><img src="assets/img/foto-rabanada.webp" alt="Rabanada dourada" loading="lazy"><figcaption>Rabanada Dourada</figcaption></figure>
+        <figure><img src="assets/img/foto-pudim.webp" alt="Pudim de leite condensado" loading="lazy"><figcaption>Pudim de Leite</figcaption></figure>
+        <figure><img src="assets/img/foto-salmao.webp" alt="Salmão ao forno" loading="lazy"><figcaption>Salmão ao Forno</figcaption></figure>
+        <figure><img src="assets/img/foto-arroz.webp" alt="Arroz de Natal" loading="lazy"><figcaption>Arroz de Natal</figcaption></figure>
+        <figure><img src="assets/img/foto-pernil.webp" alt="Pernil assado" loading="lazy"><figcaption>Pernil Desfiável</figcaption></figure>
+        <figure class="big"><img src="assets/img/foto-ponche.webp" alt="Ponche de frutas natalino" loading="lazy"><figcaption>Ponche de Frutas</figcaption></figure>
+        <figure><img src="assets/img/foto-mousse.webp" alt="Mousse de chocolate" loading="lazy"><figcaption>Mousse de Chocolate</figcaption></figure>
+        <figure><img src="assets/img/foto-farofa.webp" alt="Farofa natalina" loading="lazy"><figcaption>Farofa Natalina</figcaption></figure>
+        <figure><img src="assets/img/foto-batatas.webp" alt="Batatas assadas com alecrim" loading="lazy"><figcaption>Batatas Assadas</figcaption></figure>
+      </div>
+      <p class="menu-note">Imagens ilustrativas.</p>
+      <a class="btn" href="#oferta" data-cta style="max-width:420px;margin:26px auto 0">QUERO MINHA CEIA POR R$ 19,90</a>
+    </div>
+  </section>
 
   <div class="stats">
     <div class="container stats-grid">
@@ -62,13 +104,6 @@
     </div>
   </div>
 
-  <section class="verse">
-    <div class="container narrow center">
-      <div class="orn"><span>✦</span></div>
-      <p>“Cozinhar para quem a gente ama é uma das formas mais bonitas de dizer feliz Natal.”</p>
-      <small>Organize a ceia com antecedência e aproveite a noite à mesa, com a família.</small>
-    </div>
-  </section>
 
   <section class="section">
     <div class="container center">
@@ -104,9 +139,9 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="gift">
     <div class="container center">
-      <span class="eyebrow">Bônus grátis</span>
+      <span class="gift-tag">🎁 BÔNUS GRÁTIS</span>
       <h2>Sobremesas de Natal: 10 receitas</h2>
       <p class="sub">Para fechar a ceia: tortas, pavês, mousses e doces de forno. Vem junto, sem custo extra.</p>
       <div class="show">
@@ -152,6 +187,8 @@
           <li>Guia rápido da cozinha e das sobras</li>
           <li>BÔNUS: 10 Sobremesas de Natal</li>
         </ul>
+        <p class="count-t">⏰ A ceia está chegando:</p>
+        <div class="count" id="count"><div><b id="cd">--</b><small>dias</small></div><div><b id="ch">--</b><small>horas</small></div><div><b id="cm">--</b><small>min</small></div><div><b id="cs">--</b><small>seg</small></div></div>
         <div class="price"><small>Pagamento único</small><strong>R$ 19,90</strong><em>Acesso imediato por e-mail</em></div>
         <a class="btn btn-lg" href="#oferta" data-cta>SIM! QUERO MINHA CEIA</a>
         <p class="pay">💳 Pix • Cartão</p>
@@ -201,6 +238,7 @@
 
   <a class="sticky-cta" href="#oferta" data-cta>QUERO O E-BOOK • R$ 19,90</a>
 
+  <script src="assets/js/natal.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 </html>
